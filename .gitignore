@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+ai_venv/
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Node/Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.env
+.env.local
+.env.*.local
+
+# Vite
+.vite/
+
+# ML Models (optional - comment out if you want to include)
+*.pt
+*.pth
+*.model
+*.weights
+
+# Snapshots and generated files
+*_snapshots/
+fire_snapshots/
+intrusion_snapshots/
+uploads/
+logs/
+
+# Cache and temporary files
+.cache/
+*.cache
+*.tmp
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE specific
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+
+# Development
+*.log
+debug.log
