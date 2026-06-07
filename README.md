@@ -18,14 +18,13 @@ Birla is an enterprise-grade CCTV analytics platform designed to integrate multi
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    Frontend (React/TypeScript)               │
-│              Vite Development Server (Port 5173)             │
+│                        Frontend          
 └────────────────────────────┬────────────────────────────────┘
                              │ HTTP/REST
                              ↓
 ┌─────────────────────────────────────────────────────────────┐
-│              Backend Gateway (FastAPI/Uvicorn)               │
-│                    Port 8000                                 │
+│                     Backend Gateway                          │
+│                                                              │
 │  ┌────────────────────────────────────────────────────────┐ │
 │  │  Routes for 5 Analytics Modules                         │ │
 │  │  - Health checks & module status                        │ │
@@ -37,13 +36,11 @@ Birla is an enterprise-grade CCTV analytics platform designed to integrate multi
                              │ HTTP Proxying
         ┌────────────────────┼────────────────────┐
         ↓                    ↓                    ↓
-    Port 8101            Port 8102            Port 8103
     Helmet Svc           Fire/Smoke Svc       Intrusion Svc
         │                    │                    │
         ├────────────────────┼────────────────────┤
         │                    │
         ↓                    ↓
-    Port 8104            Port 8105
     Speed Svc            Violence Svc
 ```
 
@@ -184,8 +181,6 @@ birla/
    ```powershell
    npm run dev
    ```
-
-   The frontend will be available at `http://127.0.0.1:5173`
 
 ### Analytics Modules Setup
 
